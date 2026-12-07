@@ -54,7 +54,7 @@
     "globals": "^17.15.0",
     "jest-cli": "^30.5.2",
     "marked": "^18.4.0",
-    "rollup": "^4.68.8",
+    "rollup": "^4.70.0",
     "semantic-release": "^26.0.1"
   }
 }
