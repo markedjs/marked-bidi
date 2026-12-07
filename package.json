@@ -53,7 +53,7 @@
     "eslint": "^10.15.0",
     "globals": "^17.14.0",
     "jest-cli": "^30.5.2",
-    "marked": "^18.3.0",
+    "marked": "^18.4.0",
     "rollup": "^4.68.8",
     "semantic-release": "^26.0.1"
   }
