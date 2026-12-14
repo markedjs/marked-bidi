@@ -55,6 +55,6 @@
     "jest-cli": "^30.5.2",
     "marked": "^18.4.0",
     "rollup": "^4.70.0",
-    "semantic-release": "^26.0.1"
+    "semantic-release": "^26.0.2"
   }
 }
